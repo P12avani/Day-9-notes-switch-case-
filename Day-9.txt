@@ -1,0 +1,55 @@
+Day-9
+========================
+Switch case
+============
+If several options are available then it is not recommended to use if-else we should go for switch statement.Because it improves readability of the code.
+
+syntax
+-------------
+switch(ch){
+case 1:
+action-1;
+break;
+case 2:
+action-2;
+break;
+case 3:
+action-3;
+break;
+;;;;;;;
+case n:
+action-n;
+break;
+default:
+}
+
+until 1.4 version the allow types for the switch argument are byte,short,int,char but from 1.5 onwards corresponding wrapper classes(Byte,short,Character,Integer)
+rules:
+-------
+1.curly braces allowed
+2.inside independence are not allowed----switch(a) {
+                                         system.out.println();----wrong
+3.case  values should be only constants
+4.case variables allows expression(case 1+10+3)
+5.default wherever  to use but at the end of switch (known as fall through switch case)
+byte a=10;
+switch(a+1) {----------a+1 expression
+case 1:
+System.out.println();
+break;
+case 10:
+System.out.println("10");
+break;
+case 1000;
+System.out.println("1000");
+break;
+}
+=================================================================================================
+
+ATM operations
+
+1.deposit - deposit amount must be multiples of 100,>500,update the balance
+2.withdraw- >500,multiples of 100,> balance insufficient funds,else update balance.
+3.checkbalance-0 conditions
+4.exit
+
